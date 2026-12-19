@@ -11,7 +11,7 @@ You also need the Android app: [gyroremotegamepad.site/download](https://gyrorem
   **EXIT CAR** to get out. It uses GTA V's default controller buttons; no mods.
 - **NFS Most Wanted (2012).** Its own racing screen: nitro, handbrake, the EasyDrive arrows, and no
   gear buttons because the game has none.
-- **Each game in its own colour:** GTA V green, NFS Most Wanted (2012) red.
+- **Each game in its own colour:** GTA V green, NFS Most Wanted (2012) red (with white text on it, easier to read).
 - **Wheel turn down to 20°.** For fast racing steering (full lock at 10° of tilt). The phone app sets
   it for each game.
 - **The PC follows your phone.** No game is shown until you pick one on the phone; then the PC
@@ -31,4 +31,4 @@ You also need the Android app: [gyroremotegamepad.site/download](https://gyrorem
 Run the setup. Windows may warn you because the setup is not code-signed yet: choose
 **More info**, then **Run anyway**. Installing over an older version keeps your settings.
 
-**SHA-256:** `DAB78ABA9373782CE87BD286E8CDB9AD8895719B792103D88ADB3A740BF895FE`
+**SHA-256:** `ADBE7521959BD5B2B1ECEF36D1F64078529456C7F74F1076D3FC194B294B407A`

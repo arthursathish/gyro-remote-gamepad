@@ -143,7 +143,7 @@ steering are there at once. Tap **EXIT CAR** to get out. No mods: the game just 
 | American Truck Simulator | Truck cab with live data | Steering wheel + keys | Not tested yet |
 | Forza Horizon | Racing | Xbox controller | Not tested yet |
 | Need for Speed | Racing | Xbox controller | Not tested yet |
-| NFS Most Wanted (2012) | Racing, no gear buttons | Xbox controller | Not tested yet |
+| **NFS Most Wanted (2012)** | Racing, no gear buttons | Xbox controller | ✅ Tested |
 | Forza Motorsport (2023) | Racing | Xbox controller | Not tested yet |
 | Forza Motorsport 7 | Racing | Xbox controller | Not tested yet |
 | Assetto Corsa | Racing | Xbox controller | Not tested yet |
