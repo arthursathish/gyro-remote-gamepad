@@ -16,9 +16,13 @@ Tilt to steer. Slide to brake. Drive your PC games with the phone you already ow
 &nbsp;
 <a href="https://gyroremotegamepad.site/download"><img alt="Get the Android app" src="https://img.shields.io/badge/Get%20the-Android%20app-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>
 
-<br><br>
+<sub>No account &nbsp;·&nbsp; No ads &nbsp;·&nbsp; Wi-Fi, USB or Bluetooth &nbsp;·&nbsp; Live delay in milliseconds</sub>
 
-<img src="screenshots/pc/forza-horizon.png" width="880" alt="The Windows app showing the phone's racing screen live: brake, gas, gears and buttons">
+**[How it works](#how-it-works)** &nbsp;·&nbsp; **[Features](#features)** &nbsp;·&nbsp; **[Games](#games)** &nbsp;·&nbsp; **[Get started](#get-started)** &nbsp;·&nbsp; **[Questions](#questions)** &nbsp;·&nbsp; **[Help](#help)**
+
+<br>
+
+<img src="screenshots/pc/hero-ets2.png" width="900" alt="The Windows app showing the phone's truck screen live: speed, gear, pedals and switches">
 
 <sub>The Windows app shows your phone's screen live. Everything you touch lights up.</sub>
 
@@ -28,11 +32,39 @@ Tilt to steer. Slide to brake. Drive your PC games with the phone you already ow
 
 ## How it works
 
-| 📱 **Your phone** | ⟶ | 💻 **The Windows app** | ⟶ | 🎮 **Your game** |
-|:---:|:---:|:---:|:---:|:---:|
-| Tilt, pedals and buttons | Wi-Fi, USB or Bluetooth | Turns them into a steering wheel or an Xbox controller | | Sees a normal wheel or controller |
+<table>
+<tr>
+<th width="33%">① Your phone</th>
+<th width="33%">② The Windows app</th>
+<th width="33%">③ Your game</th>
+</tr>
+<tr>
+<td align="center" valign="top">Tilt to steer, slide the pedals, tap the buttons. Sent over Wi-Fi, USB or Bluetooth.</td>
+<td align="center" valign="top">Turns them into a virtual steering wheel or a virtual Xbox controller.</td>
+<td align="center" valign="top">Sees a normal wheel or controller, and drives.</td>
+</tr>
+</table>
 
 You need both apps: the phone is the wheel, the Windows app passes it to the game.
+
+## On your phone
+
+<table>
+<tr>
+<td colspan="2"><img src="screenshots/phone/truck-ets2.png" alt="Truck screen: live speed, gear, RPM and fuel, gears, indicators, lights and pedals"></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><sub><b>Trucks</b> (ETS2, ATS): live speed, gear, RPM and fuel, with every switch of the cab</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshots/phone/racing-forza-horizon.png" alt="Forza Horizon racing screen"></td>
+<td width="50%"><img src="screenshots/phone/gamepad.png" alt="Full gamepad screen"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Racing</b>: gears and handbrake at the edges, the rest in the middle</sub></td>
+<td align="center"><sub><b>Gamepad</b>: two sticks, pressure triggers, every button</sub></td>
+</tr>
+</table>
 
 ## Features
 
@@ -94,8 +126,8 @@ steering are there at once. Tap **EXIT CAR** to get out. No mods: the game just 
 
 <table>
 <tr>
-<td width="50%"><img src="screenshots/pc/gta5-on-foot.png" alt="GTA V on foot: the gamepad with the CAR button"></td>
-<td width="50%"><img src="screenshots/pc/gta5-in-car.png" alt="GTA V in a car: brake, gas, handbrake and car buttons"></td>
+<td width="50%"><img src="screenshots/phone/gta5-on-foot.png" alt="GTA V on foot: the gamepad with the CAR button"></td>
+<td width="50%"><img src="screenshots/phone/gta5-in-car.png" alt="GTA V in a car: brake, gas, handbrake and car buttons"></td>
 </tr>
 <tr>
 <td align="center"><sub>On foot: the gamepad, with <b>CAR</b> at the bottom</sub></td>
@@ -105,33 +137,57 @@ steering are there at once. Tap **EXIT CAR** to get out. No mods: the game just 
 
 ## Games
 
-| Game | On the phone | Status |
-|---|---|:---:|
-| 🟧 **Euro Truck Simulator 2** | Truck cab with live data | ✅ Tested |
-| 🟧 American Truck Simulator | Truck cab with live data | Not tested yet |
-| 🩷 Forza Horizon | Racing | Not tested yet |
-| 🩷 Need for Speed | Racing | Not tested yet |
-| 🟥 NFS Most Wanted (2012) | Racing, no gear buttons | Not tested yet |
-| 🟦 Forza Motorsport (2023) | Racing | Not tested yet |
-| 🟦 Forza Motorsport 7 | Racing | Not tested yet |
-| 🟦 Assetto Corsa | Racing | Not tested yet |
-| 🟦 F1 series | Racing | Not tested yet |
-| 🟩 Grand Theft Auto V | Gamepad on foot, **CAR** for pedals | Not tested yet |
-| 🟦 Any other game | Full gamepad (Xbox controller) | If the game takes an Xbox controller |
+| Game | On the phone | The PC sees | Status |
+|---|---|---|:---:|
+| **Euro Truck Simulator 2** | Truck cab with live data | Steering wheel + keys | ✅ Tested |
+| American Truck Simulator | Truck cab with live data | Steering wheel + keys | Not tested yet |
+| Forza Horizon | Racing | Xbox controller | Not tested yet |
+| Need for Speed | Racing | Xbox controller | Not tested yet |
+| NFS Most Wanted (2012) | Racing, no gear buttons | Xbox controller | Not tested yet |
+| Forza Motorsport (2023) | Racing | Xbox controller | Not tested yet |
+| Forza Motorsport 7 | Racing | Xbox controller | Not tested yet |
+| Assetto Corsa | Racing | Xbox controller | Not tested yet |
+| F1 series | Racing | Xbox controller | Not tested yet |
+| Grand Theft Auto V | Gamepad on foot, **CAR** for pedals | Xbox controller | Not tested yet |
+| Any other game | Full gamepad | Xbox controller | Works if the game takes one |
 
 <sub>"Not tested yet": the buttons follow the game's own default controller layout, but nobody has
 driven it with the real game yet. Each game has its own colour in both apps.</sub>
 
 <table>
 <tr>
-<td width="50%"><img src="screenshots/pc/nfs-most-wanted-2012.png" alt="NFS Most Wanted 2012 racing screen in red"></td>
+<td width="50%"><img src="screenshots/phone/racing-nfs-most-wanted-2012.png" alt="NFS Most Wanted 2012 racing screen in red"></td>
+<td width="50%"><img src="screenshots/phone/racing-f1.png" alt="F1 racing screen"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>NFS Most Wanted (2012)</b>: nitro, handbrake and the EasyDrive arrows</sub></td>
+<td align="center"><sub><b>F1</b>: Overtake, DRS, flashback and the MFD</sub></td>
+</tr>
+<tr>
+<td><img src="screenshots/phone/racing-assetto-corsa.png" alt="Assetto Corsa racing screen"></td>
+<td><img src="screenshots/phone/racing-forza-motorsport.png" alt="Forza Motorsport racing screen"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>Assetto Corsa</b>: KERS, DRS, traction control and ABS</sub></td>
+<td align="center"><sub><b>Forza Motorsport</b>: pit, rewind and quick actions on the arrows</sub></td>
+</tr>
+</table>
+
+## The Windows app
+
+<table>
+<tr>
+<td width="50%"><img src="screenshots/pc/welcome.png" alt="Windows app welcome screen with the phone app download code"></td>
 <td width="50%"><img src="screenshots/pc/buttons.png" alt="Settings: change what each gamepad button does, per game"></td>
 </tr>
 <tr>
-<td align="center"><sub>NFS Most Wanted (2012): nitro, handbrake and the EasyDrive arrows</sub></td>
+<td align="center"><sub>First start: a code to get the phone app, then connect</sub></td>
 <td align="center"><sub>Your own buttons for each game, and add your own games</sub></td>
 </tr>
 </table>
+
+It sets up Euro Truck Simulator 2 and American Truck Simulator by itself, follows the game you pick on
+the phone, keeps running in the tray, and draws nothing behind a full-screen game.
 
 ## Get started
 
@@ -148,10 +204,13 @@ driven it with the real game yet. Each game has its own colour in both apps.</su
 > **More info**, then **Run anyway**. Each release lists the setup's SHA-256, so you can check
 > that your download is the real one.
 
-| | Needs |
+### Requirements
+
+| | |
 |---|---|
-| 💻 PC | Windows 10 or 11, 64-bit |
-| 📱 Phone | Android 8.0 or newer, held sideways |
+| **PC** | Windows 10 or 11, 64-bit |
+| **Phone** | Android 8.0 or newer, held sideways |
+| **Connection** | The same Wi-Fi, a USB cable, or Bluetooth |
 
 ## Questions
 
